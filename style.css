@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(circle at top, #1a1f4d, #0c0f2a);
+  color: white;
+  padding-top: 80px; /* FIX NAV OVERLAP */
+}
+
+/* NAV */
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background: rgba(12, 15, 42, 0.8);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+}
+
+.logo {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+nav a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #a78bfa;
+}
+
+/* HOME */
+.home {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.home h1 {
+  font-size: 45px;
+}
+
+.home span {
+  background: linear-gradient(90deg, #a78bfa, #6c63ff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* CARD */
+.card {
+  width: 85%;
+  margin: 80px auto;
+  padding: 40px;
+  border-radius: 30px;
+  background: rgba(108, 99, 255, 0.3);
+  backdrop-filter: blur(20px);
+}
+
+/* ABOUT */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.about-img img {
+  width: 250px;
+  border-radius: 20px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.box {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 15px;
+}
+
+/* PROJECTS */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.project {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+}
+
+.project a {
+  color: #a78bfa;
+  text-decoration: none;
+}
+
+/* CONTACT */
+.contact {
+  text-align: center;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+.buttons a {
+  margin: 10px;
+  padding: 10px 20px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 20px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.buttons a:hover {
+  background: #a78bfa;
+  color: black;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 30px;
+  margin-top: 40px;
+  background: rgba(255,255,255,0.05);
+  color: #ccc;
+}
+
+/* FIX SCROLL POSITION */
+section {
+  scroll-margin-top: 100px;
+}
